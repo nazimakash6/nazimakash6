@@ -9,7 +9,14 @@ I build web applications, SaaS platforms and e-commerce systems with **Laravel, 
 - **Technical SEO** — crawlable architecture, XML sitemaps, canonicals, JSON-LD schema, page-speed engineering
 
 ## Stack
-PHP · Laravel · Livewire · Node.js · Vue.js · React · TypeScript · JavaScript · Tailwind CSS · Bootstrap · MySQL · PostgreSQL · WordPress · Shopify · Wix · Docker · Linux / VPS · AWS · Google Cloud · Git / GitHub
+PHP · Laravel · Livewire · Node.js · Express.js · Vue.js · Nuxt.js · React · Next.js · TypeScript · JavaScript · Tailwind CSS · Bootstrap · MySQL · PostgreSQL · MongoDB · SQL · WordPress · Shopify · Wix · Docker · Linux / VPS · AWS · Google Cloud · Git / GitHub
+
+## Technical SEO
+- **Performance & Core Web Vitals** — page-speed optimization for LCP, INP and CLS; asset compression, lazy loading, caching and CDN setup
+- **Crawlability & site architecture** — crawlable architecture, clean URLs, internal linking, XML sitemaps and canonicals
+- **Structured data** — JSON-LD schema for Organization, Product, Article, FAQ and Breadcrumb
+- **Security** — HTTPS/SSL and security headers
+- **Ongoing quality** — regular technical SEO and performance audits
 
 ## Experience
 - **CEO & Lead Developer — Brilliant Soft Tech** (2020–present) Custom software, web applications and e-commerce platforms; team leadership, project planning, development and deployment.
