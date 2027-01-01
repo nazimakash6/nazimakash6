@@ -23,14 +23,36 @@ PHP · Laravel · Livewire · Node.js · Express.js · Vue.js · Nuxt.js · Reac
 - **Full-Stack Developer — iNet Computers, Canada** (remote, 2023–present) Laravel web applications, RESTful services, third-party API integrations, database query optimization and performance work.
 - **Web Developer — Esource Mart, Canada** (remote, 2024–present) Website maintenance, new features, bug fixes, code quality and user experience across multiple web platforms.
 
-## Featured work
-- **Collecta ERP** — multi-tenant collections management SaaS: React + TypeScript frontend, Laravel API backend
-- **School Management System** — Laravel school administration system with QR-based attendance
-- **Pharmacy Management System** — medicine inventory, batch and expiry tracking *(private client work)*
-- **ISP Management System** — custom business and operational management solution *(private client work)*
+## Projects & Live Websites
 
-### Live websites
-inetcomputers.ca · esourcemart.ca · slimglowdaily.com · brilliantsofttech.com
+### Laravel Websites
+- [inetcomputers.ca](https://inetcomputers.ca)
+- [esourcemart.ca](https://esourcemart.ca)
+- [slimglowdaily.com](https://slimglowdaily.com)
+- [brilliantsofttech.com](https://brilliantsofttech.com)
+
+### WordPress Websites
+- [buddypackaging.co.uk](https://buddypackaging.co.uk)
+- [ranker.ae](https://ranker.ae)
+- [ranker.pk](https://ranker.pk)
+- [brilliantpackagingsuppliers.com](https://brilliantpackagingsuppliers.com)
+- [customprint.pk](https://customprint.pk)
+- [custombox.pk](https://custombox.pk)
+- [dhanoteitpark.pk](https://dhanoteitpark.pk)
+- [dhanote.net](https://dhanote.net)
+
+### Shopify
+- [mylimelite.com](https://mylimelite.com) — Shopify theme customization
+
+### Other Platforms
+- [companylisting.ae](https://companylisting.ae)
+
+### Laravel + React
+- CollectERP — multi-tenant collections SaaS
+
+### Laravel + Livewire SaaS
+- Medical SaaS Software
+- School Management SaaS
 
 ## Contact
 - Website: https://www.brilliantsofttech.com
