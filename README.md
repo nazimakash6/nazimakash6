@@ -19,9 +19,10 @@ PHP · Laravel · Livewire · Node.js · Express.js · Vue.js · Nuxt.js · Reac
 - **Ongoing quality** — regular technical SEO and performance audits
 
 ## Experience
-- **CEO & Lead Developer — Brilliant Soft Tech** (2020–present) Custom software, web applications and e-commerce platforms; team leadership, project planning, development and deployment.
-- **Full-Stack Developer — iNet Computers, Canada** (remote, 2023–present) Laravel web applications, RESTful services, third-party API integrations, database query optimization and performance work.
-- **Web Developer — Esource Mart, Canada** (remote, 2024–present) Website maintenance, new features, bug fixes, code quality and user experience across multiple web platforms.
+- **Website Maintenance & Web Development Specialist — Esource Mart, Canada** (Remote, Dec 2024 – Present) Website maintenance, new features, bug fixes, code quality and user experience across multiple web platforms.
+- **Full-Stack Developer — iNet Computers, Canada** (Remote, Oct 2023 – Present) Laravel web applications, RESTful services, third-party API integrations, database query optimization and performance work.
+- **CEO & Lead Developer — Brilliant Soft Tech** (May 2020 – Present) Custom software, web applications and e-commerce platforms; team leadership, project planning, development and deployment.
+- **Web Developer — Brilliant Packaging Suppliers** (Remote, Nov 2020 – Jul 2023) Company websites, responsive layouts, front-end/back-end improvements, mobile optimization, website structure, usability, performance, technical issues and site maintenance.
 
 ## Projects & Live Websites
 
